@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shifa International Hospitals - Leading healthcare provider in Pakistan offering world-class medical services, advanced treatments, and compassionate care.">
+  <title>Shifa International Hospitals Limited</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<!-- ═══ TOP BAR ═══ -->
+<div class="top-bar">
+  <div class="container">
+    <div class="top-bar-left">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-youtube"></i></a>
+      <a href="#"><i class="fab fa-x-twitter"></i></a>
+      <a href="#"><i class="fab fa-tiktok"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+    <div class="top-bar-right">
+      <select class="city-select" id="citySelect">
+        <option>Select City</option>
+        <option>Islamabad</option>
+        <option>Faisalabad</option>
+      </select>
+      <a href="#">International Patients</a>
+      <a href="#">Home Health</a>
+      <a href="#">Academics &amp; Research</a>
+      <a href="#">Corporate</a>
+      <a href="#">News &amp; Events</a>
+      <a href="#">Careers</a>
+      <a href="#">Virtual Tour</a>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ HEADER ═══ -->
+<header class="header" id="header">
+  <div class="container">
+    <a href="#" class="logo">
+      <div class="logo-icon">S</div>
+      <div class="logo-text">
+        <h1>Shifa International</h1>
+        <span>HOSPITALS LIMITED</span>
+      </div>
+    </a>
+
+    <nav>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#" class="active">Home</a></li>
+
+        <li>
+          <a href="#">Patient Portal <i class="fas fa-chevron-down" style="font-size:.6rem"></i></a>
+          <div class="dropdown">
+            <a href="#" class="dropdown-item">
+              <div class="dropdown-icon"><i class="fas fa-user-md"></i></div>
+              <div><h4>Find a Doctor</h4><p>Connect with the right specialist for your needs</p></div>
+            </a>
+            <a href="#" class="dropdown-item">
+              <div class="dropdown-icon"><i class="fas fa-file-medical"></i></div>
+              <div><h4>Your Diagnostic Reports</h4><p>Access your lab and imaging results securely</p></div>
+            </a>
+            <a href="#" class="dropdown-item">
+              <div class="dropdown-icon"><i class="fas fa-stethoscope"></i></div>
+              <div><h4>Second Opinion Service</h4><p>Get expert medical advice on your diagnosis</p></div>
+            </a>
+            <a href="#" class="dropdown-item">
+              <div class="dropdown-icon"><i class="fas fa-heartbeat"></i></div>
+              <div><h4>Executive Health Service</h4><p>Comprehensive screening for busy professionals</p></div>
+            </a>
+            <a href="#" class="dropdown-item">
+              <div class="dropdown-icon"><i class="fas fa-weight"></i></div>
+              <div><h4>Weight Loss Program</h4><p>Personalized plans for healthy weight goals</p></div>
+            </a>
+            <a href="#" class="dropdown-item">
+              <div class="dropdown-icon"><i class="fas fa-heart"></i></div>
+              <div><h4>Stories of Hope &amp; Healing</h4><p>Inspiring patient journeys of resilience</p></div>
+            </a>
+          </div>
+        </li>
+
+        <li><a href="#">Specialities</a></li>
+
+        <li>
+          <a href="#">Health Library <i class="fas fa-chevron-down" style="font-size:.6rem"></i></a>
+          <div class="dropdown">
+            <a href="#" class="dropdown-item">
+              <div class="dropdown-icon"><i class="fas fa-book-medical"></i></div>
+              <div><h4>Patient Guide</h4><p>A–Z health info on diseases &amp; conditions</p></div>
+            </a>
+            <a href="#" class="dropdown-item">
+              <div class="dropdown-icon"><i class="fas fa-microphone"></i></div>
+              <div><h4>Doctor Interviews</h4><p>Insights &amp; advice from our health experts</p></div>
+            </a>
+            <a href="#" class="dropdown-item">
+              <div class="dropdown-icon"><i class="fas fa-newspaper"></i></div>
+              <div><h4>Shifa News</h4><p>Health tips, awareness, and updates</p></div>
+            </a>
+            <a href="#" class="dropdown-item">
+              <div class="dropdown-icon"><i class="fas fa-blog"></i></div>
+              <div><h4>Blogs</h4><p>Tips &amp; expert perspectives on well-being</p></div>
+            </a>
+            <a href="#" class="dropdown-item">
+              <div class="dropdown-icon"><i class="fas fa-calculator"></i></div>
+              <div><h4>Health Calculators</h4><p>Track key health indicators instantly</p></div>
+            </a>
+          </div>
+        </li>
+
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </nav>
+
+    <a href="#" class="btn-login">Log in</a>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" id="heroSection">
+  <div class="hero-bg">
+    <img src="images/hero-bg.png" alt="Shifa International Hospital">
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content fade-up">
+    <div class="hero-badge">
+      <span class="dot"></span>
+      JCI Accredited Healthcare
+    </div>
+    <h2>Welcome to<br>Shifa Enterprise</h2>
+    <p>Expanding Care. Strengthening Trust. Providing world-class healthcare services across Pakistan.</p>
+    <div class="hero-btns">
+      <a href="#" class="btn-primary"><i class="fas fa-user-md"></i> Find a Doctor</a>
+      <a href="#" class="btn-outline"><i class="fas fa-play-circle"></i> Virtual Tour</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SERVICES STRIP ═══ -->
+<section class="services-strip">
+  <div class="container">
+    <div class="services-grid fade-up">
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-user-md"></i></div>
+        <h3>Find a Doctor</h3>
+        <p>Connect with the right specialist</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-file-medical-alt"></i></div>
+        <h3>Diagnostic Reports</h3>
+        <p>Access lab &amp; imaging results</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-comments-dollar"></i></div>
+        <h3>Second Opinion</h3>
+        <p>Expert advice on your diagnosis</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon"><i class="fas fa-heartbeat"></i></div>
+        <h3>Executive Health</h3>
+        <p>Comprehensive health screening</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ LOCATIONS ═══ -->
+<section class="locations" id="locations">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-label">Our Locations</div>
+      <h2>Select a Location to Continue</h2>
+      <p>Shifa's growing network of hospitals and healthcare services across Pakistan</p>
+    </div>
+    <div class="locations-grid">
+      <div class="location-card fade-up">
+        <img src="images/islamabad.png" alt="Shifa International Hospital Islamabad">
+        <div class="location-card-overlay"></div>
+        <div class="location-card-content">
+          <span class="location-tag">Flagship</span>
+          <h3>Shifa International Hospital</h3>
+          <p>Islamabad — Our premier 550-bed tertiary care facility</p>
+          <a href="#" class="location-btn">Explore <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+      <div class="location-card fade-up">
+        <img src="images/faisalabad.png" alt="Shifa National Hospital Faisalabad">
+        <div class="location-card-overlay"></div>
+        <div class="location-card-content">
+          <span class="location-tag">Expanding</span>
+          <h3>Shifa National Hospital</h3>
+          <p>Faisalabad — Bringing quality healthcare to Punjab</p>
+          <a href="#" class="location-btn">Explore <i class="fas fa-arrow-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ MISSION ═══ -->
+<section class="mission" id="mission">
+  <div class="container">
+    <div class="mission-grid">
+      <div class="mission-visual fade-up">
+        <div class="mission-card">
+          <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+          <blockquote>To bring reliable, high-quality healthcare closer to you and your family</blockquote>
+          <div class="mission-stats">
+            <div class="stat-box">
+              <h4>550+</h4>
+              <p>Hospital Beds</p>
+            </div>
+            <div class="stat-box">
+              <h4>200+</h4>
+              <p>Specialists</p>
+            </div>
+            <div class="stat-box">
+              <h4>35+</h4>
+              <p>Years of Care</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="mission-text fade-up">
+        <h2>Our Mission — Healthcare with Compassion for All</h2>
+        <p>Shifa Enterprise brings together Shifa's growing network of hospitals and healthcare services across Pakistan, making quality care more accessible to the communities we serve.</p>
+        <div class="mission-features">
+          <div class="feature-item">
+            <div class="feature-check"><i class="fas fa-check"></i></div>
+            <div>
+              <h4>Advanced Tertiary Care</h4>
+              <p>State-of-the-art hospitals with cutting-edge technology</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-check"><i class="fas fa-check"></i></div>
+            <div>
+              <h4>Experienced Medical Teams</h4>
+              <p>World-class specialists trained at leading global institutions</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-check"><i class="fas fa-check"></i></div>
+            <div>
+              <h4>Patient-Centered Care</h4>
+              <p>Compassionate approach with quality treatment standards</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-check"><i class="fas fa-check"></i></div>
+            <div>
+              <h4>JCI Accredited</h4>
+              <p>International standards of healthcare quality &amp; safety</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ NETWORK ═══ -->
+<section class="network" id="network">
+  <div class="container">
+    <div class="network-content">
+      <div class="section-label">Our Network</div>
+      <h2>A Connected Healthcare Network</h2>
+      <p>From advanced tertiary care hospitals to specialized medical centers and diagnostic services, Shifa Enterprise connects multiple locations under one trusted name.</p>
+      <div class="network-cards">
+        <div class="network-card fade-up">
+          <div class="network-card-icon"><i class="fas fa-hospital"></i></div>
+          <h3>Hospitals</h3>
+          <p>Full-service tertiary care hospitals with advanced diagnostics and treatments</p>
+        </div>
+        <div class="network-card fade-up">
+          <div class="network-card-icon"><i class="fas fa-clinic-medical"></i></div>
+          <h3>Medical Centers</h3>
+          <p>Specialized outpatient facilities providing focused care services</p>
+        </div>
+        <div class="network-card fade-up">
+          <div class="network-card-icon"><i class="fas fa-flask"></i></div>
+          <h3>Diagnostics</h3>
+          <p>State-of-the-art laboratory and imaging services for accurate results</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ NEWSLETTER ═══ -->
+<section class="newsletter">
+  <div class="container">
+    <div class="newsletter-inner fade-up">
+      <div class="newsletter-text">
+        <h2>Subscribe to Latest Hospital News</h2>
+        <p>Stay updated with health tips, medical breakthroughs, and Shifa announcements</p>
+      </div>
+      <form class="newsletter-form" id="newsletterForm" onsubmit="return false;">
+        <input type="email" placeholder="Enter your email address" required>
+        <button type="submit">Subscribe <i class="fas fa-paper-plane"></i></button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo" style="margin-bottom:8px">
+          <div class="logo-icon">S</div>
+          <div class="logo-text">
+            <h1 style="color:#fff;font-size:1.1rem">Shifa International</h1>
+            <span style="color:var(--gray-400)">HOSPITALS LIMITED</span>
+          </div>
+        </a>
+        <p>Healthcare with Compassion for all. Providing world-class medical care across Pakistan for over 35 years.</p>
+        <div class="footer-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-x-twitter"></i></a>
+          <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Patient Portal</h4>
+        <ul>
+          <li><a href="#">Find a Doctor</a></li>
+          <li><a href="#">Patient Reports</a></li>
+          <li><a href="#">Get a Second Opinion</a></li>
+          <li><a href="#">Executive Health</a></li>
+          <li><a href="#">Weight Loss Program</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Health Library</h4>
+        <ul>
+          <li><a href="#">A-Z Patient Guide</a></li>
+          <li><a href="#">Shifa News</a></li>
+          <li><a href="#">Health Calculators</a></li>
+          <li><a href="#">Doctor Interviews</a></li>
+          <li><a href="#">Blogs</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>About Us</h4>
+        <ul>
+          <li><a href="#">Company Overview</a></li>
+          <li><a href="#">Investor Relations</a></li>
+          <li><a href="#">Awards &amp; Accolades</a></li>
+          <li><a href="#">Policies</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Subsidiaries</h4>
+        <ul>
+          <li><a href="#">Shifa National Hospital Faisalabad</a></li>
+          <li><a href="#">Shifa Medical Center Islamabad</a></li>
+          <li><a href="#">Shifa Development Services</a></li>
+          <li><a href="#">Shifa CARE</a></li>
+          <li><a href="#">SIHT</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Shifa International Hospitals Ltd., Pakistan. All rights reserved.</p>
+      <div class="footer-badges">
+        <span class="jci-badge"><i class="fas fa-award"></i> JCI Accredited</span>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══ SCROLL TOP ═══ -->
+<button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+  <i class="fas fa-arrow-up"></i>
+</button>
+
+<script>
+// Mobile menu toggle
+const hamburger = document.getElementById('hamburger');
+const navLinks = document.getElementById('navLinks');
+hamburger.addEventListener('click', () => {
+  navLinks.classList.toggle('open');
+  hamburger.classList.toggle('active');
+});
+
+// Scroll to top button
+const scrollTopBtn = document.getElementById('scrollTop');
+window.addEventListener('scroll', () => {
+  scrollTopBtn.classList.toggle('visible', window.scrollY > 400);
+});
+scrollTopBtn.addEventListener('click', () => {
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
+// Header shadow on scroll
+const header = document.getElementById('header');
+window.addEventListener('scroll', () => {
+  header.style.boxShadow = window.scrollY > 10 ? '0 4px 20px rgba(0,0,0,.08)' : '0 1px 3px rgba(0,0,0,.08)';
+});
+
+// Fade-up animations on scroll
+const fadeEls = document.querySelectorAll('.fade-up');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), i * 120);
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.15 });
+fadeEls.forEach(el => observer.observe(el));
+
+// Newsletter form
+document.getElementById('newsletterForm').addEventListener('submit', function() {
+  const input = this.querySelector('input');
+  if (input.value) {
+    alert('Thank you for subscribing!');
+    input.value = '';
+  }
+});
+</script>
+
+</body>
+</html>
